@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env/
+venv/
+.venv/
+
+# Data 
+data/
+*.csv
+
+# Output files 
+*.png
+*.jpg
+*.jpeg
+*.csv
