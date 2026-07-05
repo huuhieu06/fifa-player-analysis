@@ -1,0 +1,1001 @@
+ID,Name,Age,Nationality,Club,Position,Overall,Potential,Value_Million_EUR,Wage_Thousand_EUR
+1,Ethan Kim,18,Germany,Manchester City,RW,75,79,3,152
+2,Mason Kim,18,Spain,Arsenal,CAM,83,86,96,160
+3,Mason Kim,28,Vietnam,Liverpool,CM,66,70,63,126
+4,Lucas Brown,36,France,Real Madrid,LW,68,71,172,376
+5,Ethan Lopez,27,Brazil,Real Madrid,CDM,62,67,81,296
+6,Oliver Silva,21,Spain,Arsenal,CDM,91,91,140,323
+7,Leo Smith,29,Netherlands,Bayern Munich,LW,66,73,78,28
+8,Ethan Brown,20,Italy,Juventus,CAM,61,69,151,380
+9,Liam Lopez,37,Brazil,Barcelona,CDM,83,90,126,322
+10,Lucas Smith,30,England,Inter,RW,60,66,70,264
+11,Noah Garcia,31,Germany,Dortmund,CM,78,86,113,321
+12,Mason Garcia,35,Italy,Real Madrid,CDM,86,89,39,246
+13,Mason Kim,35,Vietnam,Inter,RW,56,60,107,144
+14,Lucas Silva,19,England,Bayern Munich,GK,71,76,122,298
+15,Elijah Silva,39,Netherlands,Arsenal,ST,67,68,13,366
+16,Noah Wilson,36,Vietnam,Liverpool,CDM,85,93,86,153
+17,Leo Rossi,21,Vietnam,Arsenal,RB,76,77,76,18
+18,James Lopez,17,Brazil,Manchester City,LW,79,81,157,283
+19,Leo Lopez,19,Italy,Bayern Munich,LW,63,70,158,253
+20,Ethan Kim,20,France,PSG,GK,62,68,114,325
+21,Mateo Smith,31,Italy,Juventus,LB,63,64,82,394
+22,Leo Wilson,34,Netherlands,PSG,ST,87,89,82,311
+23,James Lopez,25,Germany,Bayern Munich,LW,79,84,81,75
+24,James Wilson,39,Vietnam,Juventus,LW,78,80,129,13
+25,James Smith,26,Portugal,Liverpool,CB,83,86,52,161
+26,Mateo Brown,20,Argentina,Inter,GK,76,80,95,173
+27,Noah Brown,35,Netherlands,Inter,CAM,64,66,93,333
+28,Mateo Khan,19,Portugal,Liverpool,GK,68,75,5,329
+29,Mateo Khan,29,Portugal,Real Madrid,LB,63,68,117,307
+30,Ethan Garcia,23,Netherlands,PSG,ST,71,78,64,341
+31,Ethan Wilson,35,Vietnam,Dortmund,LB,81,84,57,76
+32,Leo Kim,33,Vietnam,PSG,CB,57,57,161,101
+33,Noah Garcia,37,Brazil,Juventus,CDM,77,79,36,193
+34,Lucas Kim,27,England,Dortmund,CB,62,70,52,356
+35,James Nguyen,17,England,Inter,ST,59,67,110,346
+36,Oliver Brown,31,Spain,Bayern Munich,RW,85,87,45,43
+37,Ethan Brown,30,France,Bayern Munich,ST,79,83,46,145
+38,Ethan Wilson,31,Italy,Real Madrid,CDM,66,73,13,291
+39,Lucas Brown,19,Germany,Bayern Munich,RB,70,74,44,153
+40,Noah Garcia,37,Italy,Liverpool,RB,88,95,22,181
+41,Elijah Rossi,28,Netherlands,Real Madrid,RB,63,66,169,253
+42,Oliver Garcia,31,England,Dortmund,LB,68,74,76,28
+43,Leo Smith,33,Spain,Bayern Munich,CB,90,90,81,117
+44,Mason Kim,39,Argentina,Bayern Munich,RB,66,74,113,395
+45,James Smith,33,Germany,Arsenal,CM,81,81,18,355
+46,Ethan Nguyen,25,France,Inter,RW,91,91,129,231
+47,Liam Garcia,36,Brazil,Barcelona,CAM,74,82,103,378
+48,Ethan Brown,24,Germany,Arsenal,ST,76,80,59,144
+49,Lucas Smith,36,Germany,Bayern Munich,ST,86,86,165,385
+50,Liam Khan,24,Spain,Barcelona,GK,58,65,6,32
+51,Elijah Silva,26,Italy,Juventus,CAM,68,68,26,225
+52,Oliver Rossi,21,Germany,Barcelona,CAM,79,79,92,201
+53,Noah Khan,38,Brazil,Inter,LB,70,77,168,6
+54,Noah Brown,19,Spain,Dortmund,RB,71,72,66,276
+55,Liam Wilson,26,Argentina,Bayern Munich,LW,64,69,122,313
+56,Liam Rossi,26,Argentina,PSG,RW,64,69,84,79
+57,Leo Kim,28,Portugal,Liverpool,ST,83,85,26,217
+58,Ethan Brown,19,Vietnam,Liverpool,RW,77,80,16,251
+59,Mateo Kim,21,Netherlands,Bayern Munich,ST,74,81,16,126
+60,Leo Brown,33,France,Arsenal,CAM,64,67,76,238
+61,Ethan Nguyen,39,Spain,Juventus,CM,87,89,13,98
+62,Mason Khan,27,England,Barcelona,LB,68,68,81,179
+63,Elijah Smith,30,Spain,Dortmund,ST,61,62,168,372
+64,Lucas Khan,35,Germany,Barcelona,RB,74,76,49,373
+65,Liam Khan,22,Netherlands,Manchester City,CM,55,62,40,210
+66,Lucas Garcia,28,Italy,Real Madrid,RW,60,64,22,79
+67,Lucas Lopez,25,Netherlands,Inter,CB,75,75,162,107
+68,James Nguyen,30,Germany,Real Madrid,CM,57,59,14,312
+69,Lucas Silva,34,Portugal,Bayern Munich,ST,79,79,42,355
+70,Noah Brown,32,Spain,Arsenal,RW,80,88,3,206
+71,Mason Lopez,18,Spain,Barcelona,ST,80,85,86,386
+72,Oliver Nguyen,39,France,Real Madrid,CDM,59,61,80,221
+73,James Lopez,31,Vietnam,Dortmund,LW,85,88,130,86
+74,Noah Smith,17,England,Juventus,CM,87,94,121,95
+75,Ethan Garcia,17,Italy,Barcelona,ST,90,93,22,375
+76,Leo Brown,34,Argentina,Liverpool,CB,91,95,89,358
+77,Elijah Garcia,30,Netherlands,Bayern Munich,CDM,92,95,70,189
+78,Elijah Wilson,25,Argentina,Arsenal,ST,56,63,28,66
+79,Lucas Smith,30,Netherlands,Bayern Munich,ST,70,77,17,165
+80,Liam Silva,21,Italy,Manchester City,LW,69,75,45,116
+81,Oliver Wilson,37,Italy,Barcelona,CAM,60,68,170,390
+82,James Nguyen,20,Brazil,Manchester City,CB,88,90,161,393
+83,Elijah Rossi,30,Portugal,Barcelona,CM,86,88,118,76
+84,Leo Smith,20,Vietnam,Inter,RB,76,78,56,94
+85,Leo Khan,36,Argentina,Inter,GK,88,95,166,118
+86,James Garcia,37,Argentina,Dortmund,LW,89,90,73,5
+87,Liam Silva,31,Portugal,Inter,CB,61,67,27,157
+88,Liam Silva,27,England,Dortmund,CAM,83,88,59,240
+89,Ethan Nguyen,30,Brazil,Juventus,CDM,77,84,27,109
+90,Leo Wilson,36,France,Dortmund,CAM,69,77,138,173
+91,James Rossi,30,Germany,Dortmund,RW,89,94,175,108
+92,Mason Silva,33,Argentina,Liverpool,CDM,58,58,157,389
+93,Mateo Brown,23,Argentina,Juventus,LB,58,59,65,375
+94,Ethan Brown,20,Brazil,Arsenal,RB,84,87,87,333
+95,James Silva,31,England,Arsenal,RB,70,71,24,230
+96,Ethan Silva,18,France,Liverpool,RW,77,83,144,284
+97,Oliver Kim,17,Germany,Liverpool,RB,58,60,162,392
+98,Mateo Nguyen,18,England,Manchester City,GK,73,80,82,54
+99,Lucas Garcia,33,France,Juventus,CAM,81,89,88,185
+100,Leo Khan,33,Vietnam,Real Madrid,RW,92,95,155,321
+101,Mateo Rossi,25,Portugal,Bayern Munich,CAM,85,92,65,222
+102,Leo Wilson,22,Portugal,PSG,RB,83,86,158,199
+103,Liam Lopez,35,Vietnam,Manchester City,LB,56,57,180,371
+104,Ethan Nguyen,17,Brazil,Manchester City,GK,74,79,128,16
+105,Oliver Kim,18,Brazil,Manchester City,GK,74,81,166,383
+106,Ethan Brown,29,Portugal,Liverpool,CM,69,69,102,87
+107,Noah Smith,18,Netherlands,Real Madrid,LW,57,60,67,39
+108,Noah Smith,35,Netherlands,Liverpool,CAM,68,71,29,230
+109,James Brown,19,England,PSG,LW,80,87,52,220
+110,Oliver Lopez,26,Germany,Arsenal,CDM,90,95,3,207
+111,Liam Silva,23,England,Juventus,CDM,76,82,146,158
+112,Ethan Kim,31,Spain,Manchester City,LB,90,90,32,351
+113,Leo Silva,22,Netherlands,Liverpool,CAM,65,65,60,18
+114,Ethan Nguyen,28,Brazil,Manchester City,RB,60,65,85,141
+115,Leo Kim,34,Vietnam,Juventus,LW,68,71,8,109
+116,James Nguyen,28,Germany,PSG,RB,77,84,81,59
+117,Lucas Kim,27,Spain,Liverpool,RW,73,74,27,6
+118,Elijah Garcia,24,Portugal,PSG,RB,57,61,70,305
+119,Liam Kim,38,Argentina,Juventus,CAM,88,95,114,100
+120,Leo Khan,24,Argentina,Barcelona,CM,63,65,139,76
+121,Noah Rossi,23,France,Barcelona,CDM,91,95,20,230
+122,Oliver Lopez,38,Netherlands,Barcelona,CB,68,76,14,301
+123,Oliver Smith,31,Italy,Juventus,GK,84,84,126,332
+124,James Rossi,30,England,Dortmund,LW,55,60,75,212
+125,Liam Smith,32,Netherlands,Inter,ST,68,68,53,54
+126,Noah Rossi,18,Brazil,Arsenal,LW,90,92,21,123
+127,James Brown,39,Brazil,Juventus,CM,92,95,60,4
+128,Oliver Brown,37,Vietnam,Arsenal,LB,65,71,35,219
+129,James Rossi,28,Germany,Dortmund,LW,57,63,169,348
+130,James Lopez,23,England,Arsenal,ST,63,63,50,270
+131,Ethan Kim,26,Argentina,Arsenal,CDM,86,90,133,133
+132,Liam Garcia,19,Vietnam,Liverpool,CM,68,76,26,369
+133,Mason Garcia,17,England,Inter,ST,60,68,70,390
+134,Liam Khan,24,Vietnam,Arsenal,RW,73,76,155,194
+135,Mateo Smith,25,France,Barcelona,CM,77,78,168,164
+136,Liam Rossi,31,Spain,Manchester City,CDM,72,73,41,397
+137,Mateo Garcia,27,Germany,Barcelona,CB,81,84,43,121
+138,James Kim,34,Spain,Inter,RB,91,95,118,313
+139,Ethan Brown,37,Germany,Dortmund,CM,77,85,15,48
+140,Liam Smith,39,Brazil,Real Madrid,RB,69,77,122,187
+141,James Garcia,34,Brazil,Juventus,RB,92,93,46,192
+142,Lucas Rossi,28,Vietnam,Manchester City,LB,75,81,179,391
+143,Ethan Kim,35,Portugal,Dortmund,CM,81,81,3,137
+144,Liam Kim,22,Netherlands,PSG,RB,62,70,36,233
+145,Ethan Smith,39,Portugal,Arsenal,LW,55,63,147,294
+146,Mason Khan,19,Portugal,Dortmund,CB,82,88,124,399
+147,Noah Rossi,37,France,Real Madrid,ST,72,73,76,233
+148,Leo Silva,37,Portugal,Liverpool,LB,65,71,125,177
+149,Liam Nguyen,37,Vietnam,Real Madrid,CAM,91,95,96,356
+150,Lucas Smith,26,Italy,Dortmund,ST,92,95,68,72
+151,Ethan Khan,20,England,Manchester City,CB,87,93,165,210
+152,James Smith,20,Italy,Bayern Munich,CM,92,95,129,135
+153,Noah Silva,26,Brazil,Manchester City,RW,57,60,46,400
+154,Liam Nguyen,18,Argentina,Liverpool,RW,59,60,116,393
+155,Oliver Kim,27,Vietnam,Barcelona,CM,61,69,97,292
+156,Ethan Rossi,30,Germany,Liverpool,ST,88,90,165,351
+157,James Nguyen,31,France,Manchester City,CAM,92,95,4,190
+158,James Brown,23,Brazil,PSG,GK,76,78,79,369
+159,Ethan Garcia,25,Spain,Arsenal,LW,86,90,155,235
+160,Mason Smith,17,Italy,Dortmund,CM,92,95,65,292
+161,Liam Silva,20,Vietnam,Inter,CDM,55,57,39,75
+162,Leo Wilson,28,Argentina,Real Madrid,CAM,55,57,154,5
+163,Mateo Rossi,33,France,Juventus,RW,66,70,96,340
+164,Mateo Lopez,22,Spain,Barcelona,ST,73,78,170,59
+165,Lucas Garcia,28,Vietnam,Arsenal,LW,61,69,71,119
+166,Mateo Khan,30,Portugal,PSG,GK,56,62,140,354
+167,James Silva,33,Netherlands,Juventus,RW,56,58,140,14
+168,Lucas Kim,28,Germany,Liverpool,RB,56,59,99,211
+169,Oliver Nguyen,21,France,Bayern Munich,CM,68,69,92,34
+170,Noah Garcia,25,Netherlands,Barcelona,RB,59,60,135,85
+171,Ethan Smith,39,Netherlands,Real Madrid,CAM,68,76,59,371
+172,Mason Silva,32,Argentina,Barcelona,CB,89,94,178,285
+173,Elijah Smith,26,France,PSG,CAM,58,62,142,68
+174,Ethan Silva,27,Spain,Real Madrid,CM,60,62,43,91
+175,Elijah Rossi,28,Spain,Dortmund,CM,65,65,172,312
+176,Oliver Lopez,34,Argentina,Inter,RB,56,63,63,98
+177,Oliver Smith,24,Brazil,Inter,CAM,71,71,177,58
+178,Mason Rossi,19,Italy,PSG,CM,85,88,8,140
+179,Oliver Garcia,28,Brazil,Dortmund,LW,61,62,30,318
+180,Mason Smith,17,Brazil,Arsenal,RB,92,95,159,18
+181,Noah Lopez,34,England,Arsenal,RW,64,69,8,77
+182,James Lopez,23,Vietnam,Liverpool,RW,73,75,35,269
+183,Lucas Nguyen,32,Vietnam,PSG,CDM,75,78,108,108
+184,Noah Brown,25,England,Liverpool,LB,58,64,163,163
+185,Lucas Garcia,27,England,Inter,LW,58,62,73,314
+186,Noah Wilson,17,Argentina,Real Madrid,LW,78,80,37,396
+187,Noah Silva,39,Vietnam,PSG,LW,78,84,77,38
+188,Lucas Kim,26,Vietnam,Juventus,CM,67,72,110,269
+189,Mateo Brown,34,France,Liverpool,CDM,85,92,134,307
+190,James Rossi,22,Portugal,Barcelona,CAM,90,91,140,256
+191,Liam Nguyen,22,France,Dortmund,CAM,79,85,129,165
+192,Mateo Kim,35,Germany,Barcelona,CDM,70,74,44,86
+193,Mason Lopez,18,Germany,Arsenal,RB,84,88,45,7
+194,Liam Smith,19,Italy,PSG,CB,57,61,85,238
+195,Lucas Brown,18,England,Bayern Munich,LB,81,82,59,275
+196,James Garcia,28,Netherlands,Juventus,CAM,82,85,111,86
+197,Elijah Garcia,25,Vietnam,Juventus,LB,68,69,56,113
+198,Elijah Khan,29,England,Inter,CB,74,82,116,356
+199,Mateo Kim,29,Netherlands,Dortmund,CM,75,79,90,329
+200,Lucas Rossi,25,England,Bayern Munich,CB,82,87,16,313
+201,Mason Garcia,39,Brazil,Real Madrid,RB,62,62,77,14
+202,Mateo Lopez,39,England,Dortmund,RB,73,75,157,154
+203,Lucas Nguyen,21,Italy,Liverpool,CB,79,85,90,238
+204,Mateo Lopez,20,England,Inter,LW,84,90,11,150
+205,Liam Rossi,20,Italy,Manchester City,CAM,74,79,12,376
+206,Ethan Garcia,19,France,Juventus,LB,81,86,106,148
+207,Oliver Wilson,35,Germany,PSG,CDM,55,56,43,206
+208,Liam Lopez,35,Brazil,Liverpool,CB,88,95,168,115
+209,Ethan Nguyen,35,Spain,Dortmund,CAM,60,65,78,267
+210,Noah Lopez,34,France,Inter,CB,80,88,177,24
+211,Leo Khan,32,France,Dortmund,LW,81,86,169,133
+212,Liam Nguyen,34,Argentina,PSG,CAM,79,84,85,216
+213,Mason Silva,20,Portugal,Manchester City,GK,81,81,39,321
+214,Leo Lopez,29,Vietnam,Barcelona,RW,69,74,167,86
+215,Lucas Brown,37,England,Inter,CB,86,91,33,269
+216,Ethan Smith,24,Portugal,PSG,CAM,88,88,86,222
+217,Lucas Garcia,25,Italy,Juventus,CDM,91,92,110,362
+218,Mateo Lopez,23,Italy,Liverpool,CDM,66,74,8,233
+219,Liam Kim,35,Netherlands,Bayern Munich,CB,77,78,176,215
+220,Mason Kim,26,Brazil,Manchester City,LW,86,89,135,98
+221,James Silva,37,France,Liverpool,LW,67,73,162,34
+222,Oliver Kim,19,England,Bayern Munich,LW,66,69,4,71
+223,Mason Garcia,21,Italy,Arsenal,RW,67,75,144,253
+224,Oliver Khan,39,Italy,Bayern Munich,CDM,57,57,123,68
+225,Leo Rossi,19,Argentina,Liverpool,GK,64,66,145,53
+226,Lucas Brown,36,Brazil,Barcelona,LW,87,92,75,291
+227,Oliver Lopez,20,Argentina,Liverpool,CAM,65,71,49,245
+228,Lucas Silva,24,England,Liverpool,CB,64,69,77,151
+229,Elijah Wilson,26,Portugal,Dortmund,CAM,75,83,133,225
+230,Elijah Smith,24,Vietnam,Juventus,CB,67,71,140,312
+231,Mateo Silva,26,Brazil,Liverpool,ST,64,66,29,319
+232,Liam Nguyen,32,Brazil,Bayern Munich,RW,60,61,110,203
+233,Mateo Smith,26,England,Real Madrid,CM,65,68,106,185
+234,Ethan Wilson,28,Spain,Juventus,CAM,69,77,14,56
+235,Oliver Nguyen,24,France,Juventus,CB,91,92,41,345
+236,Oliver Brown,24,Italy,Arsenal,RB,64,66,163,281
+237,Lucas Rossi,21,Brazil,Liverpool,CAM,81,83,26,279
+238,Liam Wilson,33,Argentina,Arsenal,CAM,69,76,86,220
+239,Mason Rossi,24,Germany,Real Madrid,LB,66,69,88,397
+240,Lucas Brown,18,Argentina,Juventus,LW,77,84,36,51
+241,Mateo Rossi,20,Argentina,PSG,CDM,63,67,57,197
+242,Mason Garcia,21,Spain,Inter,RB,62,65,32,267
+243,Lucas Brown,37,Argentina,Juventus,CDM,55,62,172,388
+244,Oliver Kim,33,Argentina,Manchester City,LB,85,91,15,29
+245,Mason Khan,26,France,Manchester City,LB,62,67,10,244
+246,Mason Lopez,39,Brazil,Liverpool,CB,79,82,178,391
+247,James Silva,27,France,Real Madrid,CDM,69,71,57,131
+248,Oliver Smith,23,Germany,Arsenal,ST,90,93,5,319
+249,Liam Garcia,36,Portugal,Juventus,RB,72,79,73,291
+250,James Smith,30,Brazil,Bayern Munich,LW,81,88,134,12
+251,James Garcia,17,Italy,PSG,RB,59,65,171,201
+252,Mateo Kim,27,Spain,Arsenal,CAM,83,90,177,291
+253,James Silva,25,Vietnam,Manchester City,GK,73,73,15,58
+254,Elijah Lopez,32,Brazil,Arsenal,GK,89,94,86,262
+255,Oliver Khan,35,France,PSG,LW,69,72,171,252
+256,Liam Garcia,26,England,Manchester City,CDM,83,91,61,245
+257,Ethan Silva,27,England,Dortmund,RB,90,95,175,353
+258,Oliver Brown,33,Italy,Barcelona,RW,80,85,49,272
+259,Oliver Khan,20,Spain,Dortmund,CDM,89,89,93,253
+260,Lucas Rossi,25,Germany,Inter,LB,67,67,100,225
+261,Mason Nguyen,19,France,Manchester City,RW,80,87,157,375
+262,James Rossi,18,Vietnam,Barcelona,LB,58,63,42,371
+263,Oliver Nguyen,32,France,Dortmund,CM,70,77,106,149
+264,Oliver Rossi,36,Germany,Juventus,RW,79,80,49,238
+265,Mason Rossi,22,Vietnam,Liverpool,CM,60,67,40,175
+266,Leo Garcia,31,Spain,PSG,GK,55,56,22,181
+267,Ethan Garcia,35,Italy,Liverpool,GK,84,89,180,370
+268,Oliver Rossi,28,Portugal,Dortmund,CB,62,62,120,234
+269,Oliver Smith,38,France,Inter,CB,61,65,80,202
+270,Elijah Kim,35,Vietnam,Liverpool,CDM,65,66,82,165
+271,James Khan,21,Netherlands,Real Madrid,CDM,73,79,149,141
+272,James Silva,18,Germany,Liverpool,LB,73,74,74,160
+273,Ethan Khan,35,Argentina,Inter,GK,55,56,172,35
+274,Oliver Nguyen,31,Germany,Manchester City,CM,60,64,146,201
+275,Mateo Rossi,36,Germany,Dortmund,ST,63,67,170,380
+276,Lucas Kim,22,Brazil,Arsenal,RB,85,89,60,22
+277,Mateo Nguyen,26,Brazil,Barcelona,CAM,82,83,113,5
+278,Mateo Wilson,27,Portugal,Real Madrid,RB,65,72,102,337
+279,Mason Silva,24,Portugal,Dortmund,CM,85,90,52,346
+280,Liam Kim,19,France,Arsenal,ST,92,95,169,332
+281,Noah Smith,24,Germany,Barcelona,CB,76,83,84,353
+282,Lucas Kim,19,Spain,Real Madrid,LB,66,68,26,31
+283,Elijah Rossi,21,Brazil,Arsenal,LB,67,72,103,95
+284,Oliver Silva,21,Italy,PSG,CDM,58,65,19,152
+285,James Lopez,29,Brazil,Barcelona,GK,56,57,115,124
+286,Noah Silva,24,Portugal,Dortmund,GK,74,77,76,78
+287,Mateo Khan,23,Brazil,PSG,RB,58,62,45,280
+288,Oliver Silva,32,England,Bayern Munich,LB,66,67,95,374
+289,Lucas Kim,27,Germany,Manchester City,CB,70,75,64,263
+290,Mateo Wilson,26,Vietnam,PSG,CB,64,69,29,322
+291,Oliver Nguyen,38,Italy,Bayern Munich,CM,78,86,85,238
+292,James Brown,22,England,Barcelona,LW,83,89,14,247
+293,Mateo Wilson,36,Spain,Bayern Munich,GK,78,79,175,1
+294,Noah Silva,19,Argentina,Bayern Munich,CM,63,69,157,142
+295,James Nguyen,38,Brazil,Bayern Munich,CM,71,79,145,129
+296,Ethan Kim,36,Argentina,Dortmund,LB,91,95,3,105
+297,Liam Rossi,27,Argentina,Liverpool,RW,92,92,121,400
+298,Leo Silva,18,Argentina,Barcelona,LW,56,59,117,77
+299,James Brown,26,Portugal,Bayern Munich,CDM,86,89,89,15
+300,Leo Brown,28,Brazil,Manchester City,RB,73,73,117,73
+301,Ethan Garcia,38,Argentina,Juventus,GK,66,67,114,10
+302,Liam Silva,28,Germany,Inter,CAM,89,95,120,292
+303,Leo Kim,33,Italy,Real Madrid,LW,72,77,73,247
+304,James Smith,30,Italy,Bayern Munich,ST,78,82,137,237
+305,Liam Wilson,21,Brazil,Barcelona,CM,58,66,23,352
+306,Elijah Khan,38,England,Dortmund,GK,89,90,168,135
+307,Noah Nguyen,23,Vietnam,Arsenal,CAM,55,57,78,344
+308,Liam Nguyen,19,Germany,Real Madrid,RW,83,88,91,122
+309,James Rossi,34,Portugal,Dortmund,GK,83,88,178,202
+310,James Silva,32,Italy,Dortmund,GK,76,77,142,114
+311,Mason Brown,25,France,Juventus,GK,79,86,23,8
+312,James Rossi,19,England,Inter,RW,75,75,163,250
+313,Leo Silva,31,France,Juventus,GK,92,92,98,134
+314,Noah Khan,22,Germany,Bayern Munich,ST,75,83,49,319
+315,Oliver Rossi,32,England,Juventus,CB,56,63,60,31
+316,Oliver Khan,29,Italy,Inter,RB,75,83,36,216
+317,Lucas Brown,23,Vietnam,Real Madrid,RB,55,55,140,93
+318,Liam Nguyen,21,Italy,Arsenal,LB,59,61,69,93
+319,Liam Lopez,34,Portugal,Juventus,RB,66,66,36,14
+320,Leo Khan,17,Spain,Bayern Munich,CM,92,94,172,18
+321,Leo Garcia,30,Italy,Juventus,CB,87,95,159,192
+322,Liam Rossi,21,Vietnam,Liverpool,CM,62,64,27,169
+323,Elijah Smith,21,Netherlands,Juventus,RW,81,85,137,192
+324,Elijah Garcia,22,Netherlands,Liverpool,CDM,80,85,165,265
+325,Liam Nguyen,37,Netherlands,Dortmund,CDM,82,82,93,154
+326,Liam Brown,39,England,Inter,RB,80,85,163,337
+327,Lucas Rossi,25,England,Barcelona,CDM,66,66,16,228
+328,Oliver Garcia,22,Spain,Barcelona,LB,61,62,104,382
+329,Liam Smith,18,France,Inter,RB,69,70,3,374
+330,Noah Garcia,19,Vietnam,Dortmund,LB,59,62,25,114
+331,Mason Rossi,24,England,Bayern Munich,LB,70,77,150,108
+332,Mateo Wilson,36,Brazil,Arsenal,LW,55,61,122,138
+333,Mateo Wilson,34,Vietnam,Manchester City,ST,69,69,148,252
+334,Lucas Smith,30,Germany,Real Madrid,RB,60,60,53,394
+335,Mateo Lopez,25,Vietnam,Inter,CM,85,88,70,17
+336,Lucas Garcia,27,Netherlands,Manchester City,LW,66,68,151,140
+337,Leo Kim,19,Germany,Barcelona,CAM,62,70,148,343
+338,Lucas Garcia,24,Germany,Manchester City,LB,64,68,180,112
+339,Noah Khan,22,France,PSG,LW,76,82,128,94
+340,Ethan Khan,19,Germany,Barcelona,CB,66,74,7,350
+341,Mateo Nguyen,30,Italy,Inter,RB,81,86,19,302
+342,Oliver Lopez,38,England,Barcelona,CB,73,79,53,184
+343,Leo Lopez,32,Italy,Inter,RB,55,57,74,374
+344,Leo Khan,17,Germany,Dortmund,CB,89,91,70,335
+345,Elijah Lopez,28,Germany,PSG,LW,79,87,73,385
+346,Mason Lopez,37,Argentina,Dortmund,CAM,56,57,93,8
+347,Oliver Wilson,22,Spain,Dortmund,ST,57,57,54,178
+348,Noah Lopez,26,France,Inter,LB,90,94,92,1
+349,Mateo Nguyen,38,England,Juventus,ST,65,72,104,259
+350,Lucas Nguyen,24,England,Arsenal,ST,73,73,75,349
+351,Leo Khan,36,France,Barcelona,CDM,68,72,7,89
+352,Oliver Nguyen,24,Argentina,Bayern Munich,GK,64,65,132,211
+353,Liam Lopez,21,Portugal,Inter,LW,88,93,178,386
+354,Leo Silva,25,France,Arsenal,CDM,63,65,77,146
+355,Oliver Nguyen,24,Netherlands,Juventus,LW,85,90,162,371
+356,Lucas Silva,27,England,Dortmund,ST,75,83,10,108
+357,Lucas Rossi,23,Vietnam,PSG,LW,88,93,132,145
+358,Liam Smith,22,Netherlands,Juventus,CM,75,80,74,115
+359,Noah Smith,38,Germany,Arsenal,ST,59,62,132,367
+360,Noah Brown,22,Italy,Barcelona,CM,60,60,103,69
+361,Noah Khan,23,Germany,Bayern Munich,GK,74,74,159,190
+362,Ethan Nguyen,24,France,Arsenal,RB,55,60,42,258
+363,Leo Lopez,31,Netherlands,Bayern Munich,RB,68,75,26,36
+364,Liam Silva,17,Portugal,Liverpool,CB,63,63,155,253
+365,Leo Lopez,33,Portugal,Dortmund,RW,76,77,96,334
+366,Leo Rossi,32,England,Dortmund,CM,67,75,166,373
+367,Elijah Silva,33,Germany,Bayern Munich,RW,88,90,52,260
+368,Oliver Lopez,35,Vietnam,PSG,RW,78,84,108,21
+369,Leo Silva,30,France,Liverpool,CDM,63,69,79,270
+370,Lucas Kim,35,Italy,Arsenal,ST,87,91,63,376
+371,Noah Wilson,26,Italy,Barcelona,CAM,57,64,112,64
+372,Elijah Garcia,34,Italy,Liverpool,RW,87,88,129,153
+373,Ethan Nguyen,26,Germany,Liverpool,RW,73,79,156,292
+374,Ethan Brown,28,Brazil,PSG,RB,64,69,54,251
+375,Mason Silva,37,Brazil,Bayern Munich,CM,69,76,51,332
+376,Ethan Kim,39,Brazil,Real Madrid,CAM,75,75,81,37
+377,Lucas Garcia,22,Spain,Arsenal,LB,89,94,110,51
+378,Noah Khan,35,Portugal,Bayern Munich,GK,81,83,14,339
+379,Elijah Garcia,20,England,Juventus,RW,83,84,23,354
+380,Leo Kim,21,Italy,Bayern Munich,CB,84,92,24,192
+381,Elijah Khan,36,Spain,Juventus,LW,91,91,30,288
+382,Elijah Wilson,24,Netherlands,PSG,GK,86,90,59,204
+383,Ethan Khan,39,Portugal,Dortmund,RB,59,67,135,146
+384,Mason Lopez,21,France,Bayern Munich,LW,68,75,29,249
+385,Liam Silva,23,Netherlands,Real Madrid,LB,75,76,38,187
+386,Noah Kim,22,Brazil,Inter,CDM,78,83,154,124
+387,Noah Garcia,38,England,Inter,CDM,90,95,119,181
+388,Elijah Silva,33,England,PSG,CM,87,95,47,315
+389,Mateo Rossi,19,Spain,Juventus,LB,75,77,70,217
+390,Mateo Khan,39,Netherlands,Manchester City,CM,69,77,146,394
+391,James Rossi,19,France,Arsenal,RB,88,95,31,81
+392,James Brown,18,Netherlands,Juventus,CB,88,92,1,216
+393,Leo Silva,39,England,Inter,GK,56,56,115,11
+394,Lucas Nguyen,38,Germany,Bayern Munich,CAM,88,94,68,55
+395,Noah Lopez,23,Italy,PSG,GK,65,66,142,230
+396,James Garcia,18,Brazil,Juventus,ST,91,94,38,165
+397,Mason Lopez,35,Spain,Bayern Munich,CB,71,71,10,203
+398,Oliver Wilson,31,Netherlands,Juventus,RW,57,63,31,165
+399,Elijah Nguyen,18,Spain,Arsenal,ST,64,72,7,186
+400,Leo Wilson,18,Argentina,Barcelona,GK,57,62,127,292
+401,Liam Nguyen,17,Vietnam,Inter,ST,79,84,39,53
+402,Liam Wilson,29,Germany,Real Madrid,GK,85,89,147,363
+403,Mateo Rossi,39,France,Inter,ST,73,81,31,188
+404,Noah Wilson,19,Spain,Barcelona,RB,89,95,12,140
+405,Mateo Smith,18,France,Inter,RW,82,87,73,343
+406,Liam Silva,17,Vietnam,Liverpool,CM,83,91,37,224
+407,Elijah Nguyen,39,Netherlands,Inter,CAM,89,90,89,308
+408,Oliver Garcia,23,Germany,Barcelona,CAM,78,78,123,247
+409,Liam Kim,38,England,Arsenal,RB,89,92,105,107
+410,Mateo Khan,22,Vietnam,Manchester City,ST,55,56,146,98
+411,Ethan Lopez,25,Portugal,Real Madrid,CDM,62,67,173,399
+412,Leo Khan,38,Portugal,Inter,CAM,70,73,79,391
+413,Mateo Rossi,32,Italy,PSG,RW,55,56,56,43
+414,Ethan Rossi,29,England,Barcelona,RB,82,84,126,375
+415,Oliver Khan,29,Vietnam,Real Madrid,CM,75,77,168,101
+416,Oliver Garcia,28,England,Real Madrid,RW,58,60,95,378
+417,Lucas Kim,22,Vietnam,Inter,RB,61,63,179,213
+418,Elijah Garcia,22,Italy,Bayern Munich,RW,72,80,82,296
+419,Liam Lopez,27,Portugal,Dortmund,RB,70,72,72,123
+420,Mason Rossi,27,Netherlands,Liverpool,LB,65,73,64,192
+421,Liam Nguyen,37,Spain,Dortmund,CAM,68,73,20,291
+422,Elijah Brown,36,France,Dortmund,LB,81,83,140,272
+423,Oliver Khan,29,Netherlands,Juventus,CM,67,73,33,279
+424,James Smith,37,France,Juventus,CDM,72,79,47,355
+425,Liam Smith,26,France,Dortmund,LB,60,61,28,363
+426,Leo Nguyen,26,Spain,Juventus,LW,64,65,53,229
+427,Liam Lopez,26,Vietnam,Bayern Munich,CDM,81,87,160,115
+428,Elijah Brown,39,Portugal,Manchester City,RB,91,92,142,15
+429,James Khan,25,Vietnam,Dortmund,CM,68,68,150,126
+430,James Khan,30,Germany,Liverpool,CAM,82,87,95,125
+431,Mason Smith,32,Italy,Manchester City,RW,72,79,167,15
+432,Leo Nguyen,24,Vietnam,Dortmund,ST,84,89,169,136
+433,Noah Garcia,35,Argentina,Arsenal,LB,71,79,58,42
+434,Liam Nguyen,21,Germany,Juventus,RW,85,87,54,284
+435,Oliver Kim,38,England,PSG,LB,86,91,99,109
+436,Noah Smith,38,Vietnam,Juventus,LB,63,66,112,97
+437,Mason Garcia,35,France,Liverpool,ST,67,68,164,367
+438,Noah Garcia,20,Vietnam,Arsenal,CB,85,86,170,367
+439,Mason Wilson,24,Argentina,Manchester City,RW,84,92,148,8
+440,Lucas Kim,35,Argentina,Liverpool,LB,71,79,130,235
+441,Oliver Silva,29,Germany,PSG,CDM,85,93,38,31
+442,Noah Wilson,30,Italy,Arsenal,CB,91,95,167,123
+443,James Smith,24,England,Manchester City,CAM,67,68,72,33
+444,Leo Wilson,32,Spain,PSG,CB,62,69,117,298
+445,Elijah Silva,22,Spain,Bayern Munich,GK,74,75,79,64
+446,Mateo Lopez,21,Argentina,Inter,RB,66,71,13,320
+447,Mateo Brown,17,Brazil,Real Madrid,RW,87,94,68,179
+448,Oliver Wilson,37,France,Bayern Munich,CB,89,91,149,121
+449,Noah Wilson,27,France,Dortmund,GK,89,92,162,45
+450,Lucas Nguyen,37,Italy,Manchester City,CB,72,77,114,38
+451,Oliver Smith,24,Vietnam,Liverpool,ST,62,70,90,195
+452,Mateo Smith,18,Portugal,Manchester City,ST,86,94,146,293
+453,Noah Nguyen,20,Germany,PSG,CM,77,77,63,330
+454,Mateo Kim,38,England,Arsenal,ST,78,84,102,327
+455,Ethan Nguyen,35,England,Real Madrid,CDM,55,55,110,30
+456,Mateo Wilson,36,Brazil,Real Madrid,ST,85,88,109,64
+457,Noah Smith,27,Italy,PSG,CB,61,64,1,286
+458,James Kim,32,France,PSG,ST,74,77,91,282
+459,Ethan Silva,19,Spain,Manchester City,CDM,87,87,129,388
+460,James Lopez,36,Italy,Arsenal,RB,80,87,173,76
+461,Ethan Lopez,39,England,Inter,ST,89,94,170,2
+462,Oliver Lopez,37,Brazil,Bayern Munich,CDM,90,95,23,274
+463,Liam Lopez,37,Argentina,Inter,CAM,77,82,101,170
+464,Leo Kim,37,Italy,Bayern Munich,CB,78,78,180,287
+465,Ethan Khan,38,Vietnam,Real Madrid,RB,73,81,166,369
+466,Mason Rossi,31,Germany,Manchester City,RB,84,90,4,301
+467,Mateo Khan,27,England,Liverpool,RB,92,95,128,293
+468,Noah Lopez,31,Brazil,Dortmund,CB,64,71,83,349
+469,Ethan Silva,27,Argentina,Barcelona,CB,63,66,110,93
+470,Noah Garcia,39,Argentina,Barcelona,RB,60,63,74,171
+471,James Lopez,26,England,Inter,LB,69,77,111,371
+472,James Wilson,37,Portugal,Arsenal,CDM,87,95,102,95
+473,Noah Smith,30,Germany,Liverpool,LB,74,77,10,35
+474,Elijah Khan,19,Portugal,Real Madrid,LB,83,83,175,4
+475,Mateo Garcia,25,France,Juventus,CDM,79,81,172,179
+476,Leo Kim,31,Brazil,Real Madrid,CB,57,60,117,97
+477,Ethan Silva,28,England,Juventus,CDM,75,76,85,84
+478,Noah Lopez,24,England,Real Madrid,CM,84,90,113,356
+479,Mason Kim,39,Spain,Manchester City,CM,64,65,5,257
+480,Elijah Khan,24,Brazil,Barcelona,CAM,66,68,2,222
+481,Lucas Garcia,37,Brazil,Arsenal,RW,85,93,91,122
+482,Ethan Wilson,22,Germany,Barcelona,RB,83,89,136,83
+483,Elijah Wilson,38,Portugal,Arsenal,ST,61,66,169,75
+484,Mateo Lopez,30,Germany,Inter,CM,55,60,125,326
+485,Leo Silva,20,Netherlands,Barcelona,RB,58,60,94,315
+486,Lucas Garcia,23,Netherlands,Liverpool,CDM,87,93,13,48
+487,James Nguyen,19,Germany,Arsenal,CAM,62,67,125,368
+488,Mason Smith,28,Italy,Liverpool,RW,62,70,66,216
+489,Elijah Khan,24,Portugal,PSG,CDM,82,83,103,94
+490,Lucas Smith,17,Vietnam,Liverpool,LW,72,77,131,72
+491,Liam Kim,32,Vietnam,PSG,CDM,57,64,71,350
+492,Mason Wilson,34,Spain,Real Madrid,LB,78,82,155,322
+493,Lucas Brown,21,Argentina,Dortmund,CM,70,77,173,59
+494,Lucas Garcia,17,Brazil,Arsenal,ST,90,95,132,201
+495,Mateo Kim,39,Brazil,Liverpool,CDM,68,70,141,165
+496,Oliver Smith,25,Italy,Bayern Munich,CB,68,69,149,129
+497,Mason Smith,33,Netherlands,Manchester City,RW,69,69,34,278
+498,James Garcia,27,Argentina,Barcelona,CAM,80,86,105,15
+499,Ethan Garcia,25,Germany,PSG,GK,85,93,7,360
+500,Ethan Garcia,35,Vietnam,Real Madrid,CAM,59,61,120,236
+501,Ethan Garcia,25,France,PSG,CDM,84,91,154,260
+502,Ethan Rossi,37,Portugal,Manchester City,CB,62,66,57,147
+503,Noah Wilson,34,Germany,Real Madrid,CDM,60,64,15,383
+504,Elijah Lopez,31,Portugal,Barcelona,ST,72,73,12,311
+505,Liam Brown,22,Brazil,Bayern Munich,RW,82,90,117,389
+506,Elijah Kim,36,Germany,Dortmund,RB,76,77,109,377
+507,Liam Brown,19,Italy,Dortmund,GK,89,91,90,124
+508,Leo Rossi,24,Spain,Arsenal,RW,69,74,144,391
+509,Mateo Lopez,23,Portugal,PSG,LB,59,65,35,178
+510,Elijah Nguyen,28,Vietnam,Manchester City,CAM,88,88,78,145
+511,Liam Brown,24,Spain,PSG,GK,75,75,13,90
+512,Mateo Lopez,39,Italy,Liverpool,CAM,92,95,178,4
+513,Lucas Smith,27,Germany,Bayern Munich,CDM,72,80,121,384
+514,Liam Silva,26,Germany,Bayern Munich,LW,57,58,50,232
+515,Elijah Wilson,18,Netherlands,Bayern Munich,RW,55,58,39,338
+516,Lucas Rossi,17,England,Bayern Munich,CM,90,95,44,195
+517,Liam Garcia,37,Vietnam,Real Madrid,CB,89,95,65,114
+518,Lucas Garcia,19,England,PSG,CAM,90,91,163,202
+519,Elijah Smith,35,Vietnam,Manchester City,GK,89,91,107,4
+520,Lucas Rossi,19,Vietnam,Bayern Munich,CDM,62,65,17,224
+521,Mateo Nguyen,36,Vietnam,PSG,GK,66,73,143,3
+522,Leo Wilson,34,Germany,Barcelona,GK,92,93,50,101
+523,Oliver Kim,17,Italy,Juventus,RW,71,75,32,260
+524,Lucas Smith,26,England,Juventus,CAM,80,82,48,383
+525,Oliver Kim,24,France,Bayern Munich,GK,61,68,179,364
+526,Lucas Rossi,26,Portugal,Arsenal,LW,72,77,30,86
+527,Liam Lopez,36,Argentina,Manchester City,GK,92,95,163,84
+528,Oliver Wilson,34,Spain,Bayern Munich,CB,82,83,2,6
+529,Elijah Rossi,31,Portugal,Liverpool,CAM,88,95,23,40
+530,Ethan Lopez,18,Germany,PSG,CAM,66,68,54,320
+531,Ethan Khan,22,Argentina,Liverpool,LB,79,85,137,148
+532,Lucas Lopez,18,Argentina,Liverpool,ST,67,75,165,385
+533,Noah Rossi,34,Netherlands,Arsenal,CM,58,60,36,143
+534,Lucas Brown,21,England,Liverpool,CAM,70,75,5,244
+535,Noah Smith,26,France,Dortmund,LW,70,77,159,210
+536,Mateo Lopez,25,France,Liverpool,GK,91,95,62,123
+537,Noah Kim,18,France,Inter,CDM,90,91,130,121
+538,Lucas Lopez,31,Brazil,Liverpool,GK,89,95,99,127
+539,Lucas Khan,31,Brazil,PSG,LB,70,76,157,23
+540,Mason Brown,28,England,Juventus,CM,76,78,65,28
+541,Liam Rossi,18,Germany,Manchester City,CDM,92,95,6,235
+542,Liam Garcia,23,Germany,PSG,LB,78,79,125,47
+543,Lucas Rossi,26,Italy,Dortmund,CDM,57,60,45,209
+544,Mateo Silva,39,Brazil,Liverpool,RW,90,94,168,312
+545,James Lopez,38,France,Real Madrid,CB,80,83,57,370
+546,Ethan Silva,26,Italy,PSG,CB,75,79,54,17
+547,Lucas Kim,29,Brazil,Real Madrid,CAM,63,68,68,371
+548,Lucas Brown,29,Vietnam,Juventus,CDM,82,88,35,398
+549,Elijah Wilson,31,Italy,Dortmund,CM,86,89,137,180
+550,Mason Garcia,17,Italy,Juventus,LW,69,77,75,269
+551,Oliver Khan,21,Brazil,Arsenal,ST,57,63,93,26
+552,Elijah Smith,33,Brazil,Barcelona,CM,77,79,53,207
+553,Leo Silva,26,Italy,Inter,RW,65,67,109,168
+554,James Khan,37,Argentina,Dortmund,CAM,66,66,40,315
+555,James Wilson,25,Netherlands,Real Madrid,RB,57,57,107,391
+556,Lucas Garcia,22,Germany,Liverpool,LW,89,95,70,295
+557,Oliver Kim,31,Argentina,Inter,CAM,69,74,2,186
+558,Liam Smith,29,Italy,Dortmund,CAM,62,63,49,197
+559,James Lopez,21,Germany,Dortmund,CB,83,84,54,347
+560,Elijah Rossi,25,Netherlands,Dortmund,RB,83,89,29,95
+561,Leo Nguyen,38,Brazil,Real Madrid,CAM,64,66,10,82
+562,Mason Khan,37,Argentina,Liverpool,CB,69,74,23,98
+563,Noah Smith,21,Italy,Liverpool,CDM,60,62,94,198
+564,Noah Khan,31,France,Barcelona,ST,88,93,43,169
+565,James Brown,29,France,Barcelona,ST,77,81,10,194
+566,Lucas Silva,26,Germany,Inter,LB,56,62,80,256
+567,Mateo Garcia,32,England,Dortmund,RB,61,64,131,263
+568,Ethan Rossi,39,Spain,Liverpool,LW,62,66,77,273
+569,Noah Kim,37,Argentina,Barcelona,CM,76,77,61,117
+570,Elijah Lopez,22,Portugal,Liverpool,LW,87,89,27,105
+571,James Lopez,39,France,Dortmund,CDM,70,76,102,297
+572,Mason Khan,35,Netherlands,Arsenal,CB,88,89,65,284
+573,Oliver Nguyen,17,Portugal,Real Madrid,RB,62,68,142,346
+574,Mason Smith,30,France,Juventus,LW,71,78,180,27
+575,Mateo Wilson,39,Portugal,Bayern Munich,RB,68,69,161,312
+576,Ethan Khan,24,Vietnam,Barcelona,RW,82,89,82,211
+577,James Khan,23,Portugal,Juventus,CDM,75,76,36,73
+578,Liam Brown,37,Vietnam,Bayern Munich,CDM,75,75,81,87
+579,Mason Nguyen,35,Netherlands,Real Madrid,CB,90,95,54,176
+580,Noah Kim,24,Netherlands,Dortmund,CAM,85,88,175,179
+581,Elijah Brown,36,England,Dortmund,LB,55,58,64,165
+582,Noah Kim,37,Italy,Real Madrid,CM,73,73,18,1
+583,Mason Wilson,19,Germany,Juventus,LB,66,66,156,228
+584,Mason Khan,17,Netherlands,Barcelona,CDM,64,65,54,326
+585,Ethan Lopez,18,Spain,Inter,CM,91,95,131,69
+586,Lucas Rossi,34,Netherlands,PSG,CAM,61,61,109,115
+587,Mateo Wilson,19,Spain,Inter,CB,63,67,68,360
+588,Mateo Brown,37,Spain,Inter,CB,68,71,10,246
+589,Leo Rossi,28,England,Inter,RW,86,90,129,275
+590,Noah Wilson,30,Portugal,Dortmund,CAM,59,66,41,55
+591,Leo Kim,39,France,Real Madrid,GK,67,70,124,375
+592,Mateo Kim,23,Spain,Manchester City,CDM,80,81,32,60
+593,Ethan Silva,23,Italy,Barcelona,LB,85,87,98,125
+594,Leo Khan,20,Argentina,Dortmund,GK,61,65,114,177
+595,Liam Wilson,18,Brazil,Manchester City,CB,81,81,53,68
+596,Elijah Silva,26,Spain,Arsenal,RB,64,72,11,391
+597,Mason Lopez,23,Vietnam,Inter,RB,62,69,60,337
+598,Liam Wilson,34,Vietnam,Bayern Munich,GK,81,85,47,265
+599,Lucas Brown,22,Spain,Dortmund,CB,70,70,42,311
+600,Mateo Garcia,18,France,Inter,CB,79,82,171,100
+601,Mason Nguyen,39,Portugal,Juventus,ST,55,58,167,290
+602,Leo Silva,39,Germany,Barcelona,CM,87,92,30,58
+603,Mason Lopez,21,England,Liverpool,CM,59,60,116,306
+604,Ethan Rossi,21,Brazil,Juventus,CDM,83,87,179,167
+605,Oliver Garcia,38,Italy,Inter,GK,82,84,167,72
+606,Leo Brown,22,Portugal,Manchester City,CM,58,65,174,204
+607,Liam Garcia,24,Vietnam,Liverpool,RW,80,84,43,58
+608,Lucas Rossi,24,Italy,Liverpool,ST,63,67,43,97
+609,Lucas Garcia,25,Vietnam,Real Madrid,RB,89,95,97,397
+610,Mateo Nguyen,36,Italy,Liverpool,RB,69,69,122,167
+611,Ethan Rossi,28,Vietnam,PSG,CDM,58,66,63,60
+612,Leo Khan,21,Italy,Dortmund,CDM,58,65,164,87
+613,Mateo Rossi,21,Argentina,Arsenal,RB,88,94,61,343
+614,Liam Silva,38,Netherlands,Arsenal,RB,77,84,29,185
+615,Elijah Rossi,18,Brazil,Liverpool,LW,83,86,124,48
+616,James Wilson,34,Vietnam,Dortmund,GK,79,86,57,186
+617,Ethan Silva,38,France,Barcelona,ST,77,82,78,76
+618,Mason Rossi,34,Vietnam,Inter,LW,81,84,135,201
+619,Mateo Kim,25,Spain,Barcelona,RW,92,95,131,131
+620,Elijah Silva,30,France,Manchester City,GK,78,79,94,297
+621,Mateo Lopez,26,Portugal,Real Madrid,GK,87,88,46,175
+622,Lucas Rossi,18,Netherlands,Real Madrid,ST,67,70,94,98
+623,Lucas Wilson,29,Brazil,Bayern Munich,RB,86,86,66,345
+624,Lucas Wilson,28,Netherlands,Juventus,CM,65,66,110,392
+625,Elijah Lopez,30,Brazil,Real Madrid,CDM,77,85,36,261
+626,Liam Brown,28,France,Manchester City,CDM,57,58,167,52
+627,Liam Brown,36,Argentina,Arsenal,GK,67,67,127,30
+628,Ethan Silva,39,Spain,Arsenal,RB,64,64,42,64
+629,Liam Nguyen,26,France,Bayern Munich,RW,91,94,179,250
+630,Noah Kim,17,France,Liverpool,LB,74,76,169,4
+631,James Garcia,39,Portugal,Inter,LW,88,90,60,159
+632,Noah Brown,38,Brazil,Dortmund,CM,89,90,89,368
+633,Ethan Brown,39,Brazil,Dortmund,ST,59,67,108,46
+634,Liam Khan,26,Brazil,PSG,LB,84,89,129,186
+635,Mason Kim,27,Spain,Bayern Munich,LW,79,83,118,332
+636,Mateo Rossi,27,England,PSG,GK,83,85,159,212
+637,Ethan Smith,25,Argentina,Barcelona,CB,91,95,34,361
+638,Oliver Kim,39,Italy,Dortmund,LB,56,63,78,116
+639,Leo Lopez,32,Brazil,Juventus,CM,80,87,160,218
+640,Mason Garcia,32,Brazil,Liverpool,LB,59,63,5,278
+641,James Kim,37,England,Bayern Munich,RW,71,73,4,64
+642,Mason Rossi,30,Brazil,Barcelona,RB,82,87,163,292
+643,Elijah Kim,20,Netherlands,Arsenal,CAM,67,73,134,132
+644,Oliver Khan,32,England,Dortmund,LW,75,83,144,320
+645,Mateo Khan,39,Netherlands,Juventus,RB,90,90,84,102
+646,Mateo Lopez,31,France,PSG,CM,81,81,152,248
+647,Ethan Kim,27,Spain,Arsenal,GK,74,75,112,113
+648,Mateo Garcia,30,France,Liverpool,CDM,69,72,159,383
+649,James Brown,31,Brazil,Juventus,LB,92,93,35,351
+650,James Lopez,26,Brazil,Barcelona,LW,74,81,80,279
+651,Mason Khan,38,Italy,Arsenal,CB,64,68,101,139
+652,James Garcia,35,Argentina,Juventus,GK,81,83,118,395
+653,Ethan Smith,17,Germany,Arsenal,RB,59,63,154,238
+654,Elijah Khan,31,Netherlands,PSG,CAM,77,82,177,372
+655,Liam Kim,39,Portugal,Juventus,CDM,56,63,80,250
+656,Elijah Garcia,17,Portugal,Inter,LW,55,57,37,345
+657,Lucas Wilson,18,England,Manchester City,CDM,72,78,114,230
+658,Leo Wilson,18,Germany,Liverpool,CB,80,80,11,222
+659,Lucas Silva,31,England,Arsenal,ST,63,63,114,210
+660,Liam Kim,17,Germany,Arsenal,GK,89,93,163,362
+661,Ethan Lopez,18,Spain,Manchester City,LW,72,80,95,399
+662,Mateo Lopez,31,Portugal,Barcelona,CB,66,72,110,119
+663,Elijah Rossi,17,England,Juventus,CAM,74,79,20,103
+664,James Smith,28,Germany,Liverpool,ST,78,84,134,69
+665,James Brown,31,Germany,Arsenal,LB,89,95,17,111
+666,Oliver Rossi,30,England,Bayern Munich,RB,85,91,33,111
+667,Oliver Lopez,27,Netherlands,Juventus,RB,74,82,37,136
+668,Elijah Lopez,39,Vietnam,Real Madrid,CAM,82,89,114,351
+669,Mason Garcia,21,Vietnam,PSG,CM,70,78,30,74
+670,Leo Garcia,26,Italy,Barcelona,CM,57,57,6,247
+671,Oliver Smith,23,Spain,Manchester City,ST,70,78,177,73
+672,Leo Smith,37,Argentina,Manchester City,GK,58,58,39,216
+673,James Garcia,19,Netherlands,Juventus,ST,86,90,103,287
+674,Mateo Nguyen,23,Portugal,Real Madrid,CM,89,91,158,208
+675,Ethan Silva,31,France,Barcelona,GK,65,71,13,315
+676,Elijah Lopez,34,Portugal,Juventus,CAM,83,91,84,70
+677,Ethan Lopez,26,Portugal,Dortmund,CM,58,63,26,195
+678,Mason Kim,36,Brazil,Inter,RB,66,67,80,62
+679,James Kim,20,Netherlands,Barcelona,GK,58,66,22,11
+680,Leo Nguyen,24,France,Juventus,RB,88,93,122,302
+681,Leo Garcia,37,Argentina,Real Madrid,ST,90,91,53,161
+682,Liam Lopez,31,Vietnam,Barcelona,CDM,80,85,128,210
+683,Noah Brown,30,Vietnam,PSG,CB,77,85,46,243
+684,Noah Wilson,39,Brazil,Dortmund,LB,57,64,168,304
+685,Noah Brown,31,England,Dortmund,RW,79,86,4,378
+686,Oliver Kim,29,Vietnam,Barcelona,LB,63,69,108,41
+687,Mason Silva,25,Vietnam,Juventus,RW,57,63,40,69
+688,Oliver Garcia,22,Argentina,Bayern Munich,GK,68,68,148,230
+689,Oliver Khan,28,Germany,PSG,CDM,90,90,80,399
+690,Oliver Kim,19,Netherlands,Dortmund,LB,90,94,69,125
+691,Elijah Brown,18,Brazil,Real Madrid,LB,56,62,107,57
+692,Liam Nguyen,27,England,PSG,CDM,88,94,116,140
+693,Leo Garcia,38,Portugal,PSG,GK,76,82,149,238
+694,Oliver Nguyen,32,Brazil,Juventus,RB,56,62,123,256
+695,Elijah Rossi,32,France,Liverpool,RB,85,88,87,276
+696,Mason Rossi,23,Germany,Barcelona,LW,87,88,121,398
+697,Noah Garcia,28,Brazil,Bayern Munich,CM,74,81,146,292
+698,Mason Brown,20,Portugal,Manchester City,CM,70,71,9,220
+699,Elijah Brown,29,Netherlands,Juventus,LW,65,73,70,84
+700,Leo Nguyen,23,England,Dortmund,CM,64,72,16,248
+701,Liam Brown,38,France,Barcelona,RW,55,61,50,262
+702,Ethan Kim,39,Vietnam,Real Madrid,RB,82,88,37,323
+703,Ethan Smith,23,Netherlands,Bayern Munich,LW,86,92,114,75
+704,Oliver Smith,20,Italy,Arsenal,ST,66,68,62,163
+705,Liam Kim,34,Portugal,Juventus,LW,67,73,170,368
+706,Noah Smith,34,Argentina,Arsenal,GK,57,63,166,189
+707,Leo Wilson,35,Netherlands,Dortmund,CM,81,85,47,376
+708,Liam Nguyen,29,Brazil,Liverpool,CDM,60,68,68,339
+709,Leo Smith,24,Portugal,Liverpool,ST,57,64,14,38
+710,Mateo Nguyen,17,Germany,Inter,GK,74,74,178,32
+711,James Brown,33,Netherlands,Manchester City,RW,79,79,47,378
+712,Noah Wilson,26,Spain,Barcelona,RB,91,95,114,36
+713,Elijah Khan,24,England,Barcelona,RW,84,92,127,324
+714,Lucas Nguyen,34,Portugal,Inter,RB,68,75,131,210
+715,Noah Brown,23,Germany,Barcelona,CB,57,59,143,267
+716,Ethan Silva,32,Spain,Liverpool,RW,88,90,30,241
+717,Mateo Khan,19,Netherlands,Manchester City,CB,60,60,131,163
+718,Elijah Kim,37,Argentina,Arsenal,RB,73,81,131,174
+719,Lucas Wilson,31,Netherlands,Arsenal,ST,85,87,15,300
+720,Liam Nguyen,38,Portugal,Liverpool,CB,85,88,113,287
+721,Oliver Lopez,20,Netherlands,Bayern Munich,CDM,86,88,141,376
+722,Elijah Brown,29,Netherlands,Arsenal,CM,63,70,90,246
+723,Ethan Kim,24,Argentina,Juventus,RW,71,72,52,313
+724,Oliver Rossi,17,Brazil,Barcelona,LW,83,89,68,336
+725,Leo Lopez,21,Italy,Real Madrid,CAM,63,64,100,13
+726,Oliver Lopez,23,Spain,Barcelona,LB,58,61,131,229
+727,Noah Wilson,19,Spain,Dortmund,LB,79,79,96,118
+728,Oliver Garcia,35,Germany,Inter,GK,87,87,119,259
+729,Mason Wilson,20,Portugal,PSG,ST,69,69,27,169
+730,Ethan Wilson,29,Vietnam,PSG,LW,80,84,152,174
+731,James Khan,29,England,Real Madrid,RW,63,66,105,45
+732,Noah Smith,34,Netherlands,Liverpool,RW,71,74,107,126
+733,Lucas Nguyen,25,Brazil,Arsenal,LB,65,68,27,80
+734,James Garcia,23,Vietnam,PSG,LW,65,73,118,222
+735,Lucas Brown,38,Brazil,PSG,RW,85,89,83,353
+736,Elijah Wilson,25,Vietnam,Real Madrid,RW,73,78,176,22
+737,Oliver Smith,27,Argentina,Real Madrid,LW,89,95,25,350
+738,Ethan Kim,20,Netherlands,Real Madrid,CAM,58,64,132,164
+739,Lucas Smith,36,Netherlands,Liverpool,CDM,57,65,161,283
+740,Mason Smith,19,Netherlands,Dortmund,CM,76,84,92,140
+741,Liam Rossi,29,Argentina,Manchester City,CDM,84,85,173,131
+742,Oliver Brown,34,Argentina,Dortmund,CDM,79,82,136,40
+743,Leo Silva,27,Spain,Bayern Munich,RW,72,72,23,255
+744,James Kim,20,Portugal,Barcelona,RB,70,70,3,109
+745,Ethan Khan,35,Spain,Bayern Munich,CB,62,64,121,82
+746,Noah Garcia,22,England,Manchester City,GK,56,56,28,357
+747,Ethan Rossi,26,Portugal,Dortmund,CDM,63,71,25,29
+748,Mateo Rossi,19,Portugal,Real Madrid,GK,59,61,141,281
+749,Liam Rossi,22,Brazil,Real Madrid,CM,81,88,96,120
+750,Noah Kim,37,Argentina,Bayern Munich,LW,91,93,144,400
+751,Noah Smith,28,Spain,Liverpool,CM,66,69,13,40
+752,Mason Smith,30,Brazil,Juventus,CDM,62,69,76,8
+753,Leo Brown,27,France,Manchester City,CM,76,83,69,149
+754,Mateo Nguyen,24,Portugal,Barcelona,ST,61,65,141,22
+755,Mason Nguyen,33,Brazil,PSG,CB,84,87,150,138
+756,Mateo Rossi,39,Vietnam,Inter,LW,59,66,94,23
+757,Ethan Garcia,33,Italy,Inter,CAM,73,79,122,45
+758,Elijah Smith,34,Italy,Barcelona,CM,80,85,97,366
+759,Noah Brown,38,France,Bayern Munich,GK,86,86,90,196
+760,Ethan Khan,20,Portugal,Dortmund,GK,71,77,149,88
+761,Mateo Wilson,29,England,Real Madrid,RW,67,72,96,308
+762,Mateo Nguyen,29,Brazil,Dortmund,RB,70,78,77,369
+763,Elijah Nguyen,24,Brazil,Juventus,CDM,83,88,111,344
+764,Liam Smith,18,Argentina,Liverpool,GK,74,80,136,247
+765,Mateo Silva,31,England,Inter,CM,81,89,107,173
+766,James Smith,29,Italy,Juventus,RW,74,77,100,18
+767,Oliver Rossi,30,Germany,Inter,CB,85,87,92,348
+768,Oliver Wilson,36,Italy,Arsenal,LW,62,63,63,397
+769,Mateo Kim,33,Netherlands,Inter,ST,82,82,15,70
+770,Ethan Lopez,24,Germany,Liverpool,CDM,90,95,73,97
+771,Mateo Garcia,18,England,Liverpool,CM,56,57,164,25
+772,Liam Smith,37,Netherlands,Real Madrid,LB,91,95,37,51
+773,Mason Rossi,31,France,Manchester City,CB,70,78,78,320
+774,Leo Silva,19,Italy,Inter,CM,70,77,127,101
+775,James Khan,35,Netherlands,Liverpool,CM,55,63,120,136
+776,Oliver Khan,38,France,Liverpool,CB,60,62,61,124
+777,Elijah Kim,29,Portugal,Real Madrid,LB,72,72,56,293
+778,Elijah Rossi,26,Italy,Juventus,LW,60,67,108,108
+779,James Brown,22,Spain,Manchester City,GK,71,79,168,27
+780,Liam Smith,30,Germany,Juventus,CAM,65,72,2,84
+781,Elijah Brown,25,Netherlands,Bayern Munich,ST,88,92,168,79
+782,James Khan,38,Netherlands,Bayern Munich,GK,74,81,59,137
+783,Noah Lopez,25,Spain,Arsenal,CB,79,79,13,21
+784,Oliver Wilson,28,Germany,Juventus,CDM,71,74,168,247
+785,Leo Silva,31,France,Juventus,CDM,90,95,150,89
+786,Elijah Smith,27,Portugal,Dortmund,RB,80,86,98,54
+787,Ethan Garcia,35,Germany,Barcelona,CDM,72,78,135,172
+788,James Smith,24,France,Bayern Munich,GK,62,64,153,250
+789,James Garcia,29,Italy,Inter,RB,66,68,148,353
+790,Mateo Smith,21,France,Bayern Munich,CB,91,95,12,228
+791,Noah Wilson,19,Spain,Inter,CM,85,93,34,88
+792,Lucas Lopez,18,Brazil,Inter,RW,90,95,35,388
+793,Noah Nguyen,23,England,Real Madrid,RB,82,85,38,33
+794,Ethan Garcia,29,France,Dortmund,ST,66,66,173,126
+795,Noah Brown,37,Portugal,Bayern Munich,CDM,62,68,119,232
+796,Oliver Brown,28,Brazil,Manchester City,LB,85,92,25,181
+797,Mason Garcia,28,Portugal,Inter,RW,89,95,28,354
+798,Leo Brown,30,England,Arsenal,RB,87,92,121,360
+799,Oliver Lopez,17,Spain,Manchester City,CDM,86,92,67,123
+800,James Garcia,37,Spain,Juventus,CAM,63,63,113,393
+801,Lucas Wilson,18,Brazil,Inter,LB,75,77,23,174
+802,Mason Wilson,17,Vietnam,Barcelona,CB,90,93,4,398
+803,Elijah Kim,25,Brazil,Liverpool,CAM,60,65,84,355
+804,Oliver Rossi,23,Germany,Manchester City,GK,72,73,12,168
+805,Mason Khan,17,England,Arsenal,CB,72,75,144,371
+806,James Smith,20,Netherlands,Dortmund,LW,56,60,146,213
+807,Oliver Wilson,26,France,Bayern Munich,GK,58,62,154,44
+808,James Nguyen,17,Netherlands,Real Madrid,LB,88,95,23,382
+809,Leo Smith,21,Spain,Bayern Munich,ST,79,87,102,282
+810,Noah Smith,29,Spain,Bayern Munich,CAM,71,79,61,273
+811,Leo Khan,22,Portugal,PSG,CAM,91,95,11,33
+812,Elijah Brown,29,Spain,Bayern Munich,CM,62,65,164,3
+813,Elijah Kim,18,Argentina,Dortmund,CB,64,67,124,166
+814,Lucas Rossi,35,Spain,Arsenal,CM,90,93,6,22
+815,James Wilson,23,France,Dortmund,ST,59,59,63,128
+816,Leo Brown,34,Vietnam,Bayern Munich,CDM,62,66,47,275
+817,Noah Smith,23,Vietnam,PSG,GK,88,89,92,165
+818,Lucas Garcia,27,Brazil,Bayern Munich,ST,75,80,120,273
+819,Mason Lopez,20,Vietnam,Arsenal,CM,85,88,126,389
+820,James Rossi,22,Germany,Barcelona,LW,59,67,29,75
+821,Mateo Nguyen,26,England,PSG,CB,67,70,165,260
+822,Oliver Silva,35,France,Dortmund,LB,80,85,92,335
+823,Mateo Smith,22,Netherlands,Bayern Munich,RW,80,81,59,236
+824,Lucas Kim,35,France,PSG,RW,72,78,3,244
+825,Elijah Khan,34,Netherlands,PSG,CAM,86,89,147,272
+826,Mason Khan,21,Argentina,Barcelona,CAM,92,93,4,11
+827,James Wilson,21,Germany,PSG,CM,67,72,56,93
+828,Ethan Wilson,26,Spain,Bayern Munich,ST,69,74,102,201
+829,Leo Khan,39,Argentina,PSG,CB,78,85,163,224
+830,Noah Garcia,22,Brazil,Dortmund,LW,87,94,66,22
+831,Noah Silva,39,Argentina,Bayern Munich,CDM,69,76,16,167
+832,James Brown,19,Italy,Barcelona,LW,91,95,43,168
+833,Mateo Silva,30,Brazil,Liverpool,ST,70,74,20,253
+834,Mason Rossi,25,Germany,Inter,RB,65,73,156,111
+835,Lucas Brown,29,Germany,Dortmund,LW,70,74,71,167
+836,Lucas Khan,37,Spain,PSG,CAM,77,79,163,358
+837,Lucas Smith,32,Spain,Liverpool,CM,72,80,138,110
+838,Leo Khan,19,Argentina,Barcelona,GK,59,65,90,326
+839,Mason Wilson,34,France,Bayern Munich,CM,55,62,129,200
+840,Elijah Nguyen,19,England,Inter,CDM,58,58,23,342
+841,Oliver Nguyen,17,Italy,Liverpool,ST,65,73,166,137
+842,Lucas Smith,33,Vietnam,Bayern Munich,CDM,70,77,180,281
+843,Lucas Kim,26,Portugal,Liverpool,CAM,78,84,172,65
+844,Liam Smith,36,England,Manchester City,LW,91,95,130,53
+845,Ethan Brown,20,France,Barcelona,CDM,67,67,25,189
+846,Mason Rossi,35,Italy,Liverpool,ST,63,71,37,33
+847,Ethan Smith,23,Spain,Arsenal,ST,86,86,10,139
+848,Noah Nguyen,28,Brazil,Real Madrid,CAM,91,95,24,289
+849,Ethan Kim,34,Vietnam,Bayern Munich,CDM,71,72,145,332
+850,Elijah Smith,19,England,PSG,CB,69,77,146,87
+851,Mason Brown,36,Portugal,Juventus,RB,61,67,10,235
+852,Liam Kim,33,Portugal,Liverpool,CB,92,95,129,92
+853,Ethan Lopez,17,Spain,Barcelona,LW,85,93,85,378
+854,Liam Smith,24,Brazil,Bayern Munich,GK,62,69,20,208
+855,Elijah Kim,25,Spain,Inter,RW,82,88,127,381
+856,Elijah Khan,27,Germany,Arsenal,CB,90,92,51,188
+857,Elijah Nguyen,33,Spain,Arsenal,LB,86,90,118,119
+858,Elijah Rossi,35,Spain,Manchester City,CB,57,62,101,8
+859,James Khan,19,Italy,PSG,GK,62,65,161,165
+860,Noah Lopez,30,Argentina,Manchester City,LB,88,95,9,392
+861,Liam Lopez,18,Argentina,Real Madrid,ST,63,70,71,36
+862,Mason Lopez,38,France,Manchester City,LB,89,95,35,158
+863,Ethan Wilson,39,Netherlands,PSG,LB,59,65,32,45
+864,Mason Garcia,17,Vietnam,Inter,CDM,64,69,27,122
+865,Mateo Garcia,34,Portugal,Arsenal,CB,72,72,117,196
+866,Leo Silva,25,England,Manchester City,LB,89,94,2,22
+867,Liam Smith,25,Argentina,Juventus,RB,80,84,81,32
+868,James Garcia,23,Spain,Arsenal,RW,61,64,124,272
+869,Mateo Wilson,30,Italy,Arsenal,CM,87,90,83,43
+870,Lucas Garcia,27,Portugal,Dortmund,CDM,61,62,147,299
+871,Elijah Nguyen,26,Germany,Liverpool,ST,69,75,69,25
+872,Mason Lopez,26,France,Inter,CB,70,75,96,30
+873,Ethan Lopez,36,Germany,Bayern Munich,LB,84,87,9,84
+874,Ethan Garcia,21,Brazil,Barcelona,RB,86,89,177,116
+875,Liam Rossi,17,Germany,Barcelona,CM,80,84,71,270
+876,Mateo Garcia,24,Germany,Barcelona,CM,58,64,128,6
+877,Oliver Nguyen,35,England,Liverpool,GK,61,64,67,335
+878,Lucas Brown,38,Brazil,Dortmund,RW,89,93,47,211
+879,Elijah Brown,34,France,Real Madrid,CAM,78,80,61,306
+880,Elijah Smith,30,England,Arsenal,CDM,82,84,141,333
+881,James Nguyen,27,Netherlands,Arsenal,CM,87,90,139,98
+882,Noah Kim,31,Germany,Barcelona,GK,63,65,34,25
+883,Lucas Nguyen,24,France,Bayern Munich,GK,79,84,108,313
+884,Elijah Brown,34,Vietnam,Liverpool,CDM,73,75,113,303
+885,James Lopez,34,Germany,Inter,RB,63,65,92,173
+886,Noah Rossi,19,Germany,Real Madrid,LW,79,81,80,2
+887,Mason Khan,19,Brazil,Barcelona,CB,56,62,109,34
+888,Mason Kim,22,Argentina,PSG,LB,91,95,119,103
+889,Oliver Rossi,36,Vietnam,Inter,LW,70,75,110,273
+890,Oliver Nguyen,32,Italy,Barcelona,LW,82,90,111,116
+891,Ethan Khan,38,Spain,Dortmund,CB,59,65,128,303
+892,Mason Silva,19,Germany,Real Madrid,CDM,82,85,59,298
+893,Oliver Kim,23,Germany,Juventus,CDM,89,95,143,317
+894,James Wilson,35,Germany,Liverpool,RW,84,92,98,82
+895,Liam Wilson,28,Vietnam,Bayern Munich,CAM,92,95,136,396
+896,Liam Garcia,39,England,Real Madrid,CDM,58,62,158,400
+897,Mateo Nguyen,31,Brazil,Barcelona,GK,75,82,164,284
+898,James Garcia,36,Spain,Bayern Munich,ST,83,91,60,356
+899,Leo Brown,18,Vietnam,Manchester City,LW,87,95,100,374
+900,Oliver Rossi,35,Spain,PSG,RB,87,89,100,331
+901,Mason Lopez,26,Italy,Arsenal,GK,56,61,22,297
+902,Mason Nguyen,36,Italy,Real Madrid,CDM,78,86,111,382
+903,Noah Wilson,27,Spain,Manchester City,GK,71,77,73,261
+904,Elijah Garcia,20,Germany,Inter,CAM,90,94,48,291
+905,James Khan,35,Netherlands,Manchester City,CAM,68,68,67,294
+906,Ethan Silva,25,France,Liverpool,CDM,80,83,99,346
+907,Oliver Wilson,30,Argentina,Bayern Munich,CDM,71,77,110,74
+908,Lucas Garcia,28,Italy,Inter,ST,80,87,98,360
+909,Noah Kim,26,Netherlands,Liverpool,CDM,72,80,84,304
+910,Liam Nguyen,21,Italy,PSG,RB,89,95,77,61
+911,Mateo Garcia,38,Spain,Bayern Munich,CAM,91,95,6,337
+912,Liam Wilson,20,Germany,Juventus,CB,66,69,23,325
+913,James Rossi,35,Italy,Barcelona,CB,59,61,37,379
+914,Ethan Smith,37,Netherlands,Bayern Munich,CDM,62,68,105,215
+915,Oliver Khan,34,Italy,Manchester City,RW,84,88,58,201
+916,Mateo Khan,35,England,Inter,CDM,68,72,133,334
+917,Lucas Lopez,27,England,Bayern Munich,GK,75,76,136,308
+918,Mason Lopez,25,France,Arsenal,RW,59,60,108,297
+919,Ethan Kim,18,Argentina,PSG,CB,83,90,38,18
+920,Leo Smith,21,Argentina,Bayern Munich,CAM,72,75,67,54
+921,Ethan Silva,27,Germany,Barcelona,CB,65,66,139,100
+922,James Lopez,19,Portugal,Liverpool,RW,65,67,108,113
+923,Noah Smith,38,France,Juventus,CAM,89,94,56,396
+924,Ethan Rossi,24,England,Liverpool,LW,70,75,127,144
+925,Elijah Smith,21,Italy,Inter,RW,67,75,96,38
+926,Lucas Rossi,29,Italy,Liverpool,RB,88,91,16,205
+927,Elijah Kim,29,Netherlands,Arsenal,LW,81,88,14,290
+928,Mason Nguyen,25,Argentina,Juventus,CB,69,71,173,384
+929,Mateo Rossi,17,France,Inter,LB,65,70,166,382
+930,Ethan Nguyen,20,France,Real Madrid,CDM,59,66,6,78
+931,Ethan Kim,33,Italy,PSG,RB,61,67,2,158
+932,James Brown,24,Germany,Liverpool,ST,82,87,91,132
+933,Mason Nguyen,27,England,Juventus,RB,79,81,145,144
+934,James Lopez,28,Portugal,Barcelona,CB,55,59,90,263
+935,Ethan Wilson,24,Vietnam,Manchester City,CB,84,92,127,35
+936,Lucas Smith,17,Brazil,Dortmund,CDM,72,74,37,4
+937,Mason Garcia,22,Italy,Barcelona,LB,55,61,82,379
+938,Elijah Wilson,27,Vietnam,Dortmund,CM,82,88,3,72
+939,James Rossi,30,Portugal,Liverpool,ST,65,70,92,214
+940,Liam Silva,21,Vietnam,Liverpool,LB,85,89,102,50
+941,Lucas Rossi,29,Spain,Inter,CM,86,90,122,229
+942,Mason Rossi,33,Italy,Manchester City,RB,65,67,148,4
+943,Liam Lopez,25,France,Juventus,ST,62,64,87,167
+944,James Brown,22,Vietnam,Manchester City,CAM,68,71,173,317
+945,Liam Brown,37,Portugal,Arsenal,CB,85,90,29,38
+946,Mateo Nguyen,21,Brazil,Liverpool,RW,64,65,84,172
+947,Ethan Smith,21,England,Bayern Munich,ST,71,79,107,358
+948,Elijah Khan,35,Italy,Juventus,LW,65,69,65,386
+949,Ethan Silva,34,Brazil,Barcelona,CDM,79,86,114,264
+950,Ethan Kim,31,Vietnam,Manchester City,CM,61,66,36,189
+951,Lucas Smith,18,Portugal,Arsenal,GK,85,92,3,111
+952,Liam Smith,18,Brazil,PSG,GK,85,86,88,190
+953,Mason Garcia,24,France,Arsenal,RB,56,61,146,201
+954,Noah Kim,27,Netherlands,Manchester City,GK,58,61,45,77
+955,Lucas Smith,32,France,Dortmund,RB,76,84,76,77
+956,Leo Brown,26,France,Arsenal,LB,56,57,41,233
+957,Liam Wilson,35,Brazil,PSG,RB,59,62,84,258
+958,Noah Khan,34,France,Arsenal,ST,55,58,107,27
+959,Mason Silva,20,Netherlands,Juventus,CAM,75,77,32,122
+960,Mateo Khan,24,England,Inter,CDM,73,80,99,55
+961,Lucas Brown,36,England,Manchester City,CDM,67,71,144,267
+962,Elijah Lopez,24,Argentina,Juventus,CM,60,67,39,321
+963,Elijah Silva,33,Netherlands,Juventus,LB,92,95,81,117
+964,Mason Lopez,26,Portugal,Juventus,GK,71,77,62,314
+965,Mason Wilson,31,England,Bayern Munich,CB,61,67,83,370
+966,Leo Khan,38,France,Arsenal,LW,58,65,31,218
+967,Oliver Brown,31,France,Dortmund,LB,64,69,132,328
+968,Elijah Brown,28,Spain,Arsenal,CM,80,85,56,40
+969,Lucas Garcia,27,Netherlands,PSG,CB,71,74,68,245
+970,Oliver Nguyen,34,Vietnam,Inter,CB,72,80,126,383
+971,Mateo Lopez,18,Argentina,Inter,CM,66,73,108,348
+972,Leo Brown,19,Vietnam,Liverpool,GK,62,62,169,223
+973,Lucas Silva,35,Spain,Dortmund,CB,60,62,164,74
+974,Ethan Smith,31,Brazil,Dortmund,LB,57,63,141,100
+975,Elijah Nguyen,38,Italy,Inter,RB,78,83,144,244
+976,Oliver Kim,21,Netherlands,Bayern Munich,GK,74,80,120,87
+977,Liam Khan,22,Brazil,Bayern Munich,LW,85,90,77,147
+978,James Lopez,32,Italy,Real Madrid,ST,65,70,100,315
+979,Liam Nguyen,34,Argentina,Arsenal,LW,70,74,88,366
+980,Elijah Brown,33,Netherlands,Barcelona,LB,84,92,131,221
+981,Lucas Rossi,28,Brazil,Dortmund,RB,56,64,52,15
+982,Liam Lopez,39,Vietnam,Real Madrid,RW,61,62,179,94
+983,Ethan Garcia,33,Netherlands,Arsenal,RB,68,74,122,123
+984,Oliver Wilson,21,Spain,Bayern Munich,LW,77,79,117,113
+985,Lucas Wilson,26,Argentina,Inter,CDM,87,91,69,188
+986,Lucas Nguyen,29,Brazil,Juventus,ST,73,78,144,384
+987,Mason Smith,33,England,Barcelona,ST,84,84,164,161
+988,Mason Kim,29,Argentina,Arsenal,CM,58,59,36,34
+989,Lucas Nguyen,29,France,Barcelona,RB,85,86,115,74
+990,Oliver Nguyen,23,Spain,PSG,RW,88,95,154,359
+991,Oliver Garcia,36,Germany,Inter,CDM,73,77,5,317
+992,Mateo Nguyen,37,Brazil,PSG,CM,61,68,80,133
+993,Noah Lopez,24,Italy,PSG,ST,63,65,4,249
+994,Mason Garcia,21,Netherlands,Manchester City,ST,78,83,105,17
+995,Elijah Smith,30,Brazil,Real Madrid,CB,92,95,152,170
+996,Elijah Smith,28,Netherlands,Liverpool,RB,88,95,26,294
+997,Oliver Kim,28,Netherlands,Manchester City,CAM,77,77,87,379
+998,Mason Wilson,22,Brazil,Inter,CDM,74,75,5,223
+999,Elijah Smith,21,Italy,Manchester City,RW,67,73,98,181
+1000,Ethan Garcia,26,Spain,Liverpool,LW,68,68,10,389
