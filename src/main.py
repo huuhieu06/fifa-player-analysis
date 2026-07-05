@@ -6,7 +6,7 @@ df = pd.read_csv("D:/Projects/fifa_players_projects/data/fifa_players_1000.csv")
 # print(df.head())
 # print(df.info())
 # print(df.isnull().sum())
-print(df.describe())
+print(df.describe()) # bang gia tri xac suat
 
 #top 10 cau thu co OVR cao nhat 
 top10 = df.sort_values(
