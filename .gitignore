@@ -1,6 +1,7 @@
 # Python cache
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # Environment
 .env/
@@ -8,11 +9,11 @@ venv/
 .venv/
 
 # Data 
-data/
-*.csv
+data/*
+!data/fifa_players_1000.csv
+!data/top10.csv
 
 # Output files 
 *.png
 *.jpg
 *.jpeg
-*.csv
