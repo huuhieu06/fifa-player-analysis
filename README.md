@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-## FIFA Players Projects
-❗File .csv là datasheet ảo không phải dữ liệu thực tế 
-=======
 # FIFA Players Analysis
 
 Sử dụng `pandas` và `matplotlib` để phân tích dữ liệu cầu thủ FIFA.
@@ -60,4 +56,3 @@ Tập dữ liệu chính là `data/fifa_players_1000.csv`, gồm các cột:
 - `Value_Million_EUR`, `Wage_Thousand_EUR`
 
 Kết quả bảng xếp hạng được lưu tại `data/top10.csv`.
->>>>>>> 656df04 (update folder)
